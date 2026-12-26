@@ -8,7 +8,7 @@ I mod games. Sometimes I be coding too.
 
 ## Find me
 
-- [Website](https://dev.deis.me)
+- [Website](https://dev.catsniffer.com)
 - Email: [dev@deis.me](mailto:dev@deis.me)
 - Discord: `@catsniffur`
 - Steam: [cat sniffer](https://steamcommunity.com/id/catsniffermeow)
