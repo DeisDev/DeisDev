@@ -15,11 +15,15 @@
 
 I LOVED Forge mode in Halo. That was my first taste of making things in games. I started making mods when I was 16, and I’ve always loved sharing them with the communities I’m part of.
 
+I picked up coding around the same time. It was mostly Lua at first, then I gradually worked my way up to the more complex languages.
+
 Nowadays I’m usually working on a few projects at once because, y’know, why make life easier? Along with modding, I make games, build websites, create content and do graphic design. I maintain a few small projects like [nwmpublisher](https://github.com/DeisDev/nwmpublisher), a tool for publishing Garry’s Mod addons to the Steam Workshop.
+
+I also like tinkering with hardware and software. I write a lot of private programs just to make my own life easier.
 
 ### <img src="assets/title-languages.svg" width="100%" height="32" alt="Languages">
 
-`C++` · `C#` · `Rust` · `Java` · `Lua` · `JavaScript` · `Python`
+`Lua` · `C` · `C++` · `C#` · `Rust` · `Java` · `Python` · `JavaScript` · `TypeScript` · `HTML` · `CSS` · `HLSL` · `GLSL` · `PowerShell` · `Papyrus` · `ActionScript`
 
 ### <img src="assets/title-software.svg" width="100%" height="32" alt="My software">
 
