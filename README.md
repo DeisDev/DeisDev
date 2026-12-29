@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://catsniffer.com"><img src="assets/button-website.svg" alt="Website"></a>
+  <a href="https://utils.catsniffer.com"><img src="assets/button-utilities.svg" alt="Utilities"></a>
   <a href="https://steamcommunity.com/id/catsniffermeow"><img src="assets/button-steam.svg" alt="Steam"></a>
   <a href="https://www.nexusmods.com/profile/DeisDev/mods"><img src="assets/button-nexus.svg" alt="Nexus Mods"></a>
   <a href="https://modrinth.com/user/DeisDev"><img src="assets/button-modrinth.svg" alt="Modrinth"></a>
@@ -17,7 +18,7 @@ I LOVED Forge mode in Halo. That was my first taste of making things in games. I
 
 I picked up coding around the same time. It was mostly Lua at first, then I gradually worked my way up to the more complex languages.
 
-Nowadays I’m usually working on a few projects at once because, y’know, why make life easier? Along with modding, I make games, build websites, create content and do graphic design. I maintain a few small projects like [nwmpublisher](https://github.com/DeisDev/nwmpublisher), a tool for publishing Garry’s Mod addons to the Steam Workshop.
+Nowadays I’m usually working on a few projects at once because, y’know, why make life easier? Along with modding, I make games, build websites, create content and do graphic design. I maintain a few small projects like [nwmpublisher](https://github.com/DeisDev/nwmpublisher), a tool for publishing Garry’s Mod addons to the Steam Workshop. There’s also [utils.catsniffer.com](https://utils.catsniffer.com), a set of free tools for converting and compressing images, audio, video and PDFs. It all runs in your browser, so your files never get uploaded.
 
 I also like tinkering with hardware and software. I write a lot of private programs just to make my own life easier.
 
